@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>This is a Student Form</title>
+</head>
+<h2>This is a Student form</h2>
+<body>
+    <form>
+        <!-- Full Name -->
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+        <br><br>
+
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" name="password" required>
+        <br><br>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <!-- Age -->
+        <label>Age:</label>
+        <input type="number" name="age" min="1" required>
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <!-- Course Dropdown -->
+        <label>Select Course:</label>
+        <select name="course">
+            <option value="">--Select Course--</option>
+            <option value="cse">CSE</option>
+            <option value="csd">CSD</option>
+            <option value="csm">CSM</option>
+            <option value="BTech">B.Tech</option>
+            <option value="MCA">MCA</option>
+        </select>
+        <br><br>
+
+        <!-- Newsletter Checkbox -->
+        <input type="checkbox" name="newsletter">
+        <label>Subscribe to Newsletter</label>
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
